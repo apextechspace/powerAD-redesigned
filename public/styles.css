@@ -6,13 +6,13 @@
 .nav .dark{background:var(--accent);color:var(--ink)}
 .nav .menu{color:white;border-color:#ffffff50}
 .brand{letter-spacing:0;line-height:1}
-.official-logo{display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:clamp(116px,12.4vw,180px)}
+.official-logo{display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:clamp(116px,11vw,156px)}
 .official-logo img{display:block;width:100%;height:auto;object-fit:contain}
 .brand .official-logo small{margin:0;font-size:.53rem;letter-spacing:.22em;color:white;font-weight:750}
 .footer{background:var(--ink);color:white;max-width:none}
 .footer>small{color:#c3cbd0}
-.mock-brand{display:flex;align-items:center;gap:6px;background:var(--ink);padding:7px 8px;border-radius:3px}.mock-brand img{width:80px;height:auto;display:block}.mock-brand small{color:white;letter-spacing:.08em;font-size:.55rem}
-@media(max-width:760px){.nav nav{background:var(--ink);color:white}.official-logo{width:120px}.brand .official-logo small{font-size:.46rem}}
+.mock-brand{display:flex;align-items:center;gap:6px;background:var(--ink);padding:7px 8px;border-radius:3px}.mock-brand img{width:70px;height:auto;display:block}.mock-brand small{color:white;letter-spacing:.08em;font-size:.55rem}
+@media(max-width:760px){.nav nav{background:var(--ink);color:white}.official-logo{width:110px}.brand .official-logo small{font-size:.46rem}}
 
 
 /* Motion direction: editorial entrance, animated outdoor creative, subtle interactions. */
@@ -142,7 +142,7 @@
 @media(prefers-reduced-motion:reduce){.map-world{transition:none}.market-listing{transition:none}}
 .audience.stakeholder{background:#ecebe4;color:var(--ink);min-height:320px}.audience.stakeholder h3{color:var(--ink)}.audience.stakeholder p{color:var(--muted)}
 
-/* PowerAD OOH original brand indigo, sampled from the supplied live-site swatch.
+/* AdVia original brand indigo, sampled from the supplied live-site swatch.
    Keep text ink independent from brand surfaces and reserve orange for action. */
 :root{--brand-indigo:#312e5d;--brand-indigo-deep:#242143;--brand-indigo-raised:#423e70;--brand-indigo-muted:#d7d5e8;--blue:var(--brand-indigo)}
 .nav,.footer,.workflow,.story-sticky,.own,.dark,.market-symbol,.mock-brand,.format-card{background:var(--brand-indigo)}

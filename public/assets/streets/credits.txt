@@ -1,4 +1,4 @@
-PowerAD OOH • city street maps
+AdVia • city street maps
 Map data © OpenStreetMap contributors, licensed under the Open Database License (ODbL) 1.0.
 https://www.openstreetmap.org/copyright
 https://opendatacommons.org/licenses/odbl/1-0/
@@ -6,4 +6,4 @@ Source tiles from OpenFreeMap https://openfreemap.org/ via © OpenMapTiles https
 Tile set 20261122_124456_pt. Projection EPSG:3857, zoom 13, 4 by 4 tiles per city.
 Abuja starts at (4264,3887), Lagos at (4171,3947), Ibadan at (4183,3925).
 City-data.js contains place names and road label points derived from the same tiles, in 4096 units per tile. This map dataset is available under ODbL 1.0.
-Pins are illustrative PowerAD demonstrations. The map does not indicate actual billboard ownership or availability.
+Pins are illustrative AdVia demonstrations. The map does not indicate actual billboard ownership or availability.

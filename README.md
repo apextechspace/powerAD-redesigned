@@ -1,4 +1,6 @@
-# PowerAD OOH
+# AdVia
+
+AdVia is a product of PowerAD International.
 
 Responsive UI prototype for an outdoor advertising marketplace. This project contains standalone sample flows. It has no connection to live accounts, inventory, payments or bookings.
 

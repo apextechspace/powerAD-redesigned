@@ -1,7 +1,7 @@
 // Admin stakeholder directory — temporary, anonymized demonstration records.
 const uRoles=['LOAP','Advertiser','Regulator','Service provider','Admin'];
 let uRecords=null,uFilters={q:'',role:'',status:'all'},uPrevious='';
-function uData(){if(!uRecords){uRecords=[];const counts=[4,3,2,3,2],labels=['Owner','Advertiser','Regulator','Provider','Admin'],companies=['Outdoor media company','Advertising company','Regulatory organization','Creative services company','PowerAD'];counts.forEach((n,k)=>{for(let j=1;j<=n;j++){const letter=String.fromCharCode(64+j);uRecords.push({id:uRecords.length+1,name:'Sample '+labels[k]+' '+letter,email:labels[k].toLowerCase()+'-'+letter.toLowerCase()+'@example.test',role:uRoles[k],company:companies[k]+(k===4?'':' '+letter),status:'Unverified'})}})}return uRecords}
+function uData(){if(!uRecords){uRecords=[];const counts=[4,3,2,3,2],labels=['Owner','Advertiser','Regulator','Provider','Admin'],companies=['Outdoor media company','Advertising company','Regulatory organization','Creative services company','AdVia'];counts.forEach((n,k)=>{for(let j=1;j<=n;j++){const letter=String.fromCharCode(64+j);uRecords.push({id:uRecords.length+1,name:'Sample '+labels[k]+' '+letter,email:labels[k].toLowerCase()+'-'+letter.toLowerCase()+'@example.test',role:uRoles[k],company:companies[k]+(k===4?'':' '+letter),status:'Unverified'})}})}return uRecords}
 const uId=u=>'USR-'+String(u.id).padStart(4,'0');
 const uPath=(u,s='')=>'#users/'+u.id+s;
 const uAvatar=u=>'<span class="user-avatar role-'+uRoles.indexOf(u.role)+'">'+aesc(u.role==='LOAP'?'LO':u.role==='Service provider'?'SP':u.role.slice(0,2).toUpperCase())+'</span>';
